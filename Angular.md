@@ -6,7 +6,7 @@
 
 ## CLI
 - ng g c products/product-detail.component --flat
-- ng g m "" -m app.module | Create module then add to app.module.
+- ng g m products/product.module -m app.module | Create module then add to app.module.
 - ng new name - New project
 - ng serve
 
