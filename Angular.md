@@ -12,14 +12,14 @@
 - RouterModule.forRoot([], { useHash: true })
 - use obserable instead of snapshot if parameter changes without leaving page
 - Route in code: 
-	1. Import Router.
-	2. Call: this._router.navigate(['/home']);
+  1. Import Router.
+  2. Call: this._router.navigate(['/home']);
 - Routes registered in order of occurance.
 - Route module import order matters.
 - RouterModule.forChild so that it doesnt get registered a second time.
 
 ## Other
-- + convert string to numeric
+- \+ convert string to numeric
 - find
 
 ## Modules
