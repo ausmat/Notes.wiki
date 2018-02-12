@@ -6,12 +6,14 @@
 
 ## CLI
 
-**ng g**
-- Generates a new object
-  - c - Componenet
-  - m - Module
-  - -m name - Import module to provided module.
-  - --flat - Don't create new folder.
+**ng generate | ng g**
+- Generates a new fils
+  - _c/component_ 
+  - _m/module_ 
+  - _-m name_ - Import module to provided module.
+  - _--flat_ - Don't create new folder.
+  - _e/enum_
+  - _d/directive_
 
 _Examples:_
 - ng g c products/product-detail.component --flat
@@ -19,13 +21,21 @@ _Examples:_
 
 **ng new**
 - Create new project
-- --routing - Add routing module
+- _--routing_ - Add routing module
 
 **ng serve**
 - Build and run server. 
 - Can be added to 'npm start' in packages.json
-- add -o to open default browser
+- Add -o/-open/--open to open default browser
+- _--port/-port/-p_ - Specifies port.
 
+**ng test/ ng e2e**
+- Run tests
+
+**ng build**
+- Builds the app and puts the files in the dist folder.
+- _--prod_ - To minify, perform tree shaking and pre-compile templates
+- _--base-href_ - Base url for the application. 
 
 ## Routing
 - Webserver URL rewriting??
