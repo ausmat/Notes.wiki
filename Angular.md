@@ -1,4 +1,8 @@
 ### Menu
+- [CLI](https://github.com/ausmat/Notes/wiki/Angular#cli)
+- [Routing](https://github.com/ausmat/Notes/wiki/Angular#routing)
+- [Modules](https://github.com/ausmat/Notes/wiki/Angular#modules)
+- [NgModules](https://github.com/ausmat/Notes/wiki/Angular#ngmodule)
 
 ## CLI
 - ng g c products/product-detail.component --flat
