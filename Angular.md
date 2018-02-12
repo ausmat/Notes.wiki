@@ -5,10 +5,26 @@
 - [NgModules](https://github.com/ausmat/Notes/wiki/Angular#ngmodule)
 
 ## CLI
+
+**ng g**
+- Generates a new object
+  - c - Componenet
+  - m - Module
+  - -m name - Import module to provided module.
+  - --flat - Don't create new folder.
+
+_Examples:_
 - ng g c products/product-detail.component --flat
-- ng g m products/product.module -m app.module | Create module then add to app.module.
-- ng new name - New project
-- ng serve
+- ng g m products/product.module -m app.module 
+
+**ng new**
+- Create new project
+- --routing - Add routing module
+
+**ng serve**
+- Build and run server. 
+- Can be added to 'npm start' in packages.json
+- add -o to open default browser
 
 
 ## Routing
