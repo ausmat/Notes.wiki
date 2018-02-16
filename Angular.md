@@ -63,3 +63,6 @@ _Examples:_
 - Exports: Modules
 - Providers: Services
 - Bootstrat: startup Component. Only 1 in app.module
+
+## Components
+- Data transfer: Input, Output or Template Variables.
