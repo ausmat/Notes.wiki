@@ -69,3 +69,9 @@ _Examples:_
 
 ## Directives
 - Structural Directives (*): Change the shape of the DOM. Add or remove elements. Ex: *ngFor, *ngIf
+
+**ngIf**: Doesn't render Element
+
+**ngFor**:
+
+**[Hidden]=""**: Renders element
