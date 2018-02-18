@@ -84,3 +84,6 @@ _Examples:_
     <span *ngSwitchDefault>Normal Start</span>
   </div>
 ```
+**ngClass**
+
+**ngStyle**
