@@ -84,6 +84,6 @@ _Examples:_
     <span *ngSwitchDefault>Normal Start</span>
   </div>
 ```
-**ngClass**
+**ngClass**: Can call function that returns object, string of classes or array of classes.
 
 **ngStyle**
