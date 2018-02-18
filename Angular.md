@@ -68,4 +68,4 @@ _Examples:_
 - Data transfer: Input, Output or Template Variables.
 
 ## Directives
-- Structural Directives (*****): Change the shape of the DOM. Add or remove elements. Ex: *ngFor, *ngIf
+- Structural Directives (*): Change the shape of the DOM. Add or remove elements. Ex: *ngFor, *ngIf
