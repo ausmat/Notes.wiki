@@ -75,3 +75,12 @@ _Examples:_
 **ngFor**:
 
 **[Hidden]=""**: Renders element
+
+**ngSwitch**: 
+```javascript
+  <div [ngSwitch]="event?.time">
+    <span *ngSwitchCase="'8:00 am'">Early Start</span>
+    <span *ngSwitchCase="'10:00 am'">Late Start</span>
+    <span *ngSwitchDefault>Normal Start</span>
+  </div>
+```
