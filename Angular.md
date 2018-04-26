@@ -87,3 +87,18 @@ _Examples:_
 **ngClass**: Can call function that returns object, string of classes or array of classes.
 
 **ngStyle**
+
+
+-----
+# RXJS
+- map and filter.
+- Observable:
+```
+  return Observable.create(observer => {
+     const ws = new WebSocket('ws://localhost:3030');
+     ws.addEventListener('message', message => {
+         observer.next(Number(message.data));
+     });
+  });
+```
+- async Pipe: {{ observable | async }}
