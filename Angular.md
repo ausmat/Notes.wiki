@@ -3,6 +3,8 @@
 - [Routing](https://github.com/ausmat/Notes/wiki/Angular#routing)
 - [Modules](https://github.com/ausmat/Notes/wiki/Angular#modules)
 - [NgModules](https://github.com/ausmat/Notes/wiki/Angular#ngmodule)
+- [Components](https://github.com/ausmat/Notes/wiki/Angular#components)
+- [Directives](https://github.com/ausmat/Notes/wiki/Angular#directives)
 - [Observables/RXJS](https://github.com/ausmat/Notes/wiki/Angular#observablesrxjs)
 
 ## CLI
@@ -90,7 +92,7 @@ _Examples:_
 
 **ngStyle**
 
-# Observables/RXJS
+## Observables/RXJS
 - map and filter.
 - Observable:
 ```
