@@ -110,7 +110,7 @@ getNums(){
       return this.getNums().pipe(map( (x:number) => x * 3));
    }
 ```
-- subscribe:
+- Subscribe to observable:
 ` this.numberSvc.getTrippleNums().subscribe(data => console.log(data));`
 
 - NgRx/Redux: Subscribe to changes in application state stored in a service. Component updates when data changes in service it is subscribed to.
