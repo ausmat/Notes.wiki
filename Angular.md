@@ -88,17 +88,24 @@ _Examples:_
 
 **ngStyle**
 
-
------
-# RXJS
+# Observables/RXJS
 - map and filter.
 - Observable:
 ```
+getNums(){
   return Observable.create(observer => {
      const ws = new WebSocket('ws://localhost:3030');
      ws.addEventListener('message', message => {
          observer.next(Number(message.data));
      });
   });
+}
 ```
 - async Pipe: {{ observable | async }}
+- .pipe:
+```
+   getTrippleNums() {
+      return this.getNums().pipe(map( (x:number) => x * 3));
+   }
+```
+- NgRx/Redux: Subscribe to changes in application state stored in a service. Component updates when data changes in service it is subscribed to.
