@@ -3,6 +3,7 @@
 - [Routing](https://github.com/ausmat/Notes/wiki/Angular#routing)
 - [Modules](https://github.com/ausmat/Notes/wiki/Angular#modules)
 - [NgModules](https://github.com/ausmat/Notes/wiki/Angular#ngmodule)
+- [Observables/RXJS](https://github.com/ausmat/Notes/wiki/Angular#observablesrxjs)
 
 ## CLI
 
