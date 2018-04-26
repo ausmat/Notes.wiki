@@ -11,6 +11,7 @@
 - Generates a new fils
   - _c/component_ 
   - _m/module_ 
+  - _p/pipe_
   - _-m name_ - Import module to provided module.
   - _--flat_ - Don't create new folder.
   - _e/enum_
@@ -109,4 +110,7 @@ getNums(){
       return this.getNums().pipe(map( (x:number) => x * 3));
    }
 ```
+- subscribe:
+` this.numberSvc.getTrippleNums().subscribe(data => console.log(data));`
+
 - NgRx/Redux: Subscribe to changes in application state stored in a service. Component updates when data changes in service it is subscribed to.
