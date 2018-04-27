@@ -1,3 +1,5 @@
+## CSS Properties
+
 **Display**
 - Block - Span width of their container. Linebreak after element.
 - Inline - Span width of their content.
@@ -38,3 +40,11 @@ _Clearfix:_
   clear: both;
 }
 ```
+
+## CSS Tips
+
+- **Center Element**
+
+_Block Element:_ Define a width. Add `margin:0 auto;`
+
+_Inline Element:_ `text-align:center`
