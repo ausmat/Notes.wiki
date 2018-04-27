@@ -41,6 +41,10 @@ _Clearfix:_
 }
 ```
 
+**Text-indent** Move Text.
+
+**Background-Position** Shift background image.
+
 ## CSS Tips
 
 - **Center Element**
@@ -48,3 +52,7 @@ _Clearfix:_
 _Block Element:_ Define a width. Add `margin:0 auto;`
 
 _Inline Element:_ `text-align:center`
+
+- **Base65 Encode Images** 
+
+https://www.davidbcalhoun.com/2011/when-to-base64-encode-images-and-when-not-to/
