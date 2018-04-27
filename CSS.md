@@ -77,3 +77,6 @@ _Inline Element:_ `text-align:center`
 - **Base65 Encode Images** 
 
 https://www.davidbcalhoun.com/2011/when-to-base64-encode-images-and-when-not-to/
+
+## Responsive Design
+- Use ems instead of pixels. `target/context=result`
