@@ -78,5 +78,20 @@ _Inline Element:_ `text-align:center`
 
 https://www.davidbcalhoun.com/2011/when-to-base64-encode-images-and-when-not-to/
 
-## Responsive Design
+## Responsive/Adaptive Design
 - Use ems instead of pixels. `target/context=result`
+[FlexMath](http://responsv.com/flexible-math/)
+
+- Fluid Design: Use percentages
+
+**Media Queries**
+```
+@media screen and (max-width:320px) {
+    body {
+        font-size:100%
+    }
+}
+```
+
+- max-wdith
+- min-width 
