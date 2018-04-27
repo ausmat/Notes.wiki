@@ -45,6 +45,27 @@ _Clearfix:_
 
 **Background-Position** Shift background image.
 
+**Pseudo Classes**
+- :last-child
+- :hover
+- :focus
+- :active
+- :visited
+- :first-child
+- :last-child
+- :nth-child(even)/:nth-child(an+b)
+- :nth-of-type()
+
+[Resource](https://css-tricks.com/pseudo-class-selectors/?utmr=http%3A%2F%2Fcampus.codeschool.com%2Fcourses%2Fcss-cross-country%2Flevel%2F8%2Fsection%2F1%2Fpseudo-sitzmark)
+
+**Pseudo Element**
+- :after - `content: 'Content to add after';`
+- :before
+- :first-letter
+- :first-line
+
+[Resources](https://css-tricks.com/pseudo-element-roundup/?utmr=http%3A%2F%2Fcampus.codeschool.com%2Fcourses%2Fcss-cross-country%2Flevel%2F8%2Fsection%2F1%2Fpseudo-sitzmark)
+
 ## CSS Tips
 
 - **Center Element**
