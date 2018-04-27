@@ -1,3 +1,8 @@
+**Display**
+- Block - Span width of their container. Linebreak after element.
+- Inline - Span width of their content.
+- Inline-block - Display like inline but allows you to manipulate full box model.
+
 **Position**
 - Static
 - Relative - relative to default position.
