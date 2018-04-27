@@ -24,3 +24,12 @@
 - right- No floating elements allowed on the right side
 - both - No floating elements allowed on either the left or the right side
 - inherit - The element inherits the clear value of its parent
+
+_Clearfix:_
+```
+.clearfix:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+```
