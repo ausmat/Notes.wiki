@@ -80,6 +80,7 @@ https://www.davidbcalhoun.com/2011/when-to-base64-encode-images-and-when-not-to/
 
 ## Responsive/Adaptive Design
 - Use ems instead of pixels. `target/context=result`
+
 [FlexMath](http://responsv.com/flexible-math/)
 
 - Fluid Design: Use percentages
