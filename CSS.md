@@ -17,3 +17,10 @@
 - right- The element floats to the right of its container
 - none - The element does not float (will be displayed just where it occurs in the text). This is default
 - inherit - The element inherits the float value of its parent
+
+**Clear**
+- none - Allows floating elements on both sides. This is default
+- left - No floating elements allowed on the left side
+- right- No floating elements allowed on the right side
+- both - No floating elements allowed on either the left or the right side
+- inherit - The element inherits the clear value of its parent
