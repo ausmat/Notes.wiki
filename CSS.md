@@ -1,5 +1,25 @@
 ## CSS Properties
 
+**Flex Box** `display:flex`
+- Only affects direct child elements.
+- flex-direction: column/row/column-reverse/row-reverse
+- flex-wrap: wrap/nowrap/wrap-reverse - Should it wrap the elements?
+- flex-flow: shorthand for direction and wrap
+- justify-content: 
+  - center
+  - flex-start - default
+  - flex-end
+  - space-around - spaces them with equal spacing.
+  - space-between - no spacing on ends.
+- align-items: Vertical alignment
+  - center
+  - flex-start
+  - flex-end
+  - stretch - stretches to fill container vertically.
+  - baseline
+
+[FlexBox Resource](https://www.w3schools.com/css/css3_flexbox.asp)
+
 **Max-Width** 
 
 - Scale img, video, object, embed
