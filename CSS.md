@@ -104,3 +104,10 @@ https://www.davidbcalhoun.com/2011/when-to-base64-encode-images-and-when-not-to/
 
 - max-wdith
 - min-width 
+- orientation
+- aspect-ratio
+- color
+- color-index
+- resolution
+- scan
+- grid
