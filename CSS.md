@@ -1,5 +1,13 @@
 ## CSS Properties
 
+**Test-Transform**
+- lowercase: makes all of the letters in the selected text lowercase.
+- uppercase: makes all of the letters in the selected text uppercase.
+- capitalize: capitalizes the first letter of each word in the selected text.
+- none: leaves the text's case and capitalization exactly as it was entered.
+- inherit: gives the text the case and capitalization of its parent.
+- full-width: Is a keyword forcing the writing of a character inside a square, allowing them to be aligned in the usual East Asian scripts.
+
 **Display**
 - Block - Span width of their container. Linebreak after element.
 - Inline - Span width of their content.
