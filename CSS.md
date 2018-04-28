@@ -1,6 +1,10 @@
 ## CSS Properties
 
-**Test-Transform**
+**Max-Width** 
+
+- Scale img, video, object, embed
+
+**Text-Transform**
 - lowercase: makes all of the letters in the selected text lowercase.
 - uppercase: makes all of the letters in the selected text uppercase.
 - capitalize: capitalizes the first letter of each word in the selected text.
