@@ -1,5 +1,16 @@
 ## CSS Properties
 
+**Transition**
+- Timing Function:
+  - ease
+  - linear
+  - ease-in
+  - ease-out
+  - initial
+  - inherit
+  - ease-in-out
+  - cubic-bezier
+
 **Flex Box** `display:flex`
 - Only affects direct child elements.
 - flex-direction: column/row/column-reverse/row-reverse
