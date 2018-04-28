@@ -99,6 +99,11 @@ _Clearfix:_
 [Resources](https://css-tricks.com/pseudo-element-roundup/?utmr=http%3A%2F%2Fcampus.codeschool.com%2Fcourses%2Fcss-cross-country%2Flevel%2F8%2Fsection%2F1%2Fpseudo-sitzmark)
 
 ## CSS Tips
+- **Vendor Prefixes**
+  - webkit -Safari/chrome
+  - moz - Firefox
+  - ms - I.E.
+  - o - Opera
 
 - **Center Element**
 
